@@ -1,0 +1,498 @@
+.loginWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 65px);
+  padding: 24px;
+}
+
+.loginCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  width: min(420px, 100%);
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.loginIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--lime-ghost);
+  color: var(--lime);
+}
+
+.loginTitle {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.loginText {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.loginField {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.loginField input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+}
+
+.loginField input:focus {
+  outline: none;
+  border-color: var(--lime);
+}
+
+.loginError {
+  color: var(--danger);
+  font-size: 13px;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+}
+
+.appBar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 24px;
+  background: rgba(16, 16, 16, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  color: var(--muted);
+  font-size: 13px;
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.tab:hover {
+  color: var(--text);
+  background: var(--surface);
+}
+
+.tabActive {
+  background: var(--lime);
+  color: var(--on-lime);
+  font-weight: 600;
+}
+
+.tabActive:hover {
+  background: var(--lime);
+  color: var(--on-lime);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding-inline: 5px;
+  border-radius: 999px;
+  background: var(--danger);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.appActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.savedHint,
+.errorHint {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+}
+
+.savedHint {
+  color: var(--lime);
+}
+
+.errorHint {
+  color: var(--danger);
+}
+
+.logout {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.logout:hover {
+  color: var(--danger);
+  border-color: var(--danger);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 1100px;
+  margin-inline: auto;
+  padding: 24px;
+}
+
+.sectionPicker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sectionChip {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 14px;
+  transition:
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.sectionChip:hover {
+  border-color: var(--lime);
+  color: var(--text);
+}
+
+.sectionChipActive {
+  border-color: var(--lime);
+  color: var(--lime);
+}
+
+.sectionChipEn {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  color: var(--muted-2);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: clamp(16px, 3vw, 28px);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.panelHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.panelTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.panelTitle svg {
+  color: var(--lime);
+}
+
+.panelText {
+  color: var(--muted);
+  font-size: 13.5px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.fieldWide {
+  grid-column: 1 / -1;
+}
+
+.fieldLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--lime);
+}
+
+textarea.input {
+  resize: vertical;
+  min-height: 72px;
+  line-height: 1.7;
+}
+
+.colorInput {
+  width: 100%;
+  height: 41px;
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  cursor: pointer;
+}
+
+.addButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  border: 1px dashed var(--border-soft);
+  color: var(--lime);
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: border-color 0.2s ease;
+}
+
+.addButton:hover {
+  border-color: var(--lime);
+}
+
+.entries {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.entry {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+}
+
+.entryHead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.entryIndex {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--lime);
+}
+
+.entryTitle {
+  font-weight: 700;
+  font-size: 14px;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.removeButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  color: var(--muted-2);
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.removeButton:hover {
+  color: var(--danger);
+  background: rgba(255, 92, 92, 0.1);
+}
+
+.featuredToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.featuredToggle input {
+  accent-color: var(--lime);
+}
+
+.empty {
+  color: var(--muted-2);
+  font-size: 13px;
+  padding: 8px 0;
+}
+
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+}
+
+.messageHead {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+}
+
+.messageName {
+  font-weight: 700;
+}
+
+.messageMeta {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--lime);
+}
+
+.messageDate {
+  font-size: 11.5px;
+  color: var(--muted-2);
+  margin-inline-start: auto;
+}
+
+.messageService {
+  align-self: flex-start;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--lime-ghost);
+  color: var(--lime);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.messageText {
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.85;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 720px) {
+  .body {
+    padding: 16px;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .appBar {
+    padding: 12px 16px;
+  }
+
+  .appActions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

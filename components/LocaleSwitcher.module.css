@@ -1,0 +1,47 @@
+.switcher {
+  position: fixed;
+  top: 74px;
+  inset-inline-start: 16px;
+  z-index: 70;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(16, 16, 16, 0.9);
+  backdrop-filter: blur(10px);
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.switcher svg {
+  color: var(--lime);
+}
+
+.option {
+  color: var(--muted);
+  transition: color 0.2s ease;
+}
+
+.option:hover {
+  color: var(--text);
+}
+
+.active {
+  color: var(--lime);
+  font-weight: 700;
+}
+
+.divider {
+  color: var(--muted-2);
+}
+
+@media (max-width: 600px) {
+  .switcher {
+    top: 70px;
+    inset-inline-start: 10px;
+    padding: 5px 10px;
+    font-size: 10px;
+  }
+}

@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+.env*.local
+.env
+ref-favorable
+ref-playful
+*.zip
+AGENTS.md
+WhatsApp Image*.jpeg
+scripts/
+data/messages.json
+data/*.tmp
