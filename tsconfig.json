@@ -38,6 +38,7 @@
   "exclude": [
     "node_modules",
     "ref-favorable",
-    "ref-playful"
+    "ref-playful",
+    "info-site"
   ]
 }
